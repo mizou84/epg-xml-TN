@@ -4,131 +4,130 @@
     <display-name>Wataniya 1</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Logo_T%C3%A9l%C3%A9vision_tunisienne_1%2C_2017.svg/960px-Logo_T%C3%A9l%C3%A9vision_tunisienne_1%2C_2017.svg.png"/>
   </channel>
-  <programme start="20261229060000 +0100" stop="20261229060100 +0100" channel="wataniya1">
+  <programme start="20261230060000 +0100" stop="20261230060100 +0100" channel="wataniya1">
     <title lang="ar">النشيد الرسمي</title>
     <desc lang="ar">النشيد الرسمي</desc>
   </programme>
-  <programme start="20261229060200 +0100" stop="20261229061400 +0100" channel="wataniya1">
+  <programme start="20261230060200 +0100" stop="20261230061900 +0100" channel="wataniya1">
     <title lang="ar">القرآن الكريم</title>
     <desc lang="ar">تلاوة لما تيسر من آيات الذكر الحكيم</desc>
   </programme>
-  <programme start="20261229061500 +0100" stop="20261229064400 +0100" channel="wataniya1">
+  <programme start="20261230062000 +0100" stop="20261230064400 +0100" channel="wataniya1">
     <title lang="ar">ابتهالات</title>
     <desc lang="ar">لحظات روحانية مع ابتهالات خاشعة تلامس القلوب وتُحلّق بالأرواح نحو السمو. بكلمات مناجية وأصوات صادقة،… حيث ترتقي الأرواح وتطمئن القلوب.</desc>
   </programme>
-  <programme start="20261229064500 +0100" stop="20261229070900 +0100" channel="wataniya1">
+  <programme start="20261230064500 +0100" stop="20261230070900 +0100" channel="wataniya1">
     <title lang="ar">في خلقه شؤون</title>
     <desc lang="ar">وثائقي يسلّط الضوء على عظمة خلق الله وتنوّع شؤونه في الكون، من خلال عرض مشاهد الطبيعة والحياة، مبرزًا دقّة الخلق وجماله وتجدّده المستمر بأسلوب بصري وتأمّلي يعزّز الإيمان والتفكّر</desc>
   </programme>
-  <programme start="20261229071000 +0100" stop="20261229075900 +0100" channel="wataniya1">
+  <programme start="20261230071000 +0100" stop="20261230075900 +0100" channel="wataniya1">
     <title lang="ar">المسلسل التاريخي ج2: خالد بن الوليد </title>
     <desc lang="ar"> مسلسل خالد بن الوليد ويُعرف أيضاً باسم خالد بن الوليد: سيف الله المسلول هو عمل درامي تاريخي أُنتج عام 2007  من إنتاج سوري وكويتي، وعُرض في سبتمبر 2007)، ويستكمل مسيرة القائد خالد بن الوليد في مرحلة الفتوحات الإسلامية بدءاً من حملة العراق بعد حروب الردة وصولاً إلى الشام ومواجهة الفرس والروم.             </desc>
   </programme>
-  <programme start="20261229080000 +0100" stop="20261229085900 +0100" channel="wataniya1">
-    <title lang="ar">شريط وثائقي: حول تاريخ حديقة البلفيدير</title>
-    <desc lang="ar">شريط وثائقي: حول تاريخ حديقة البلفيدير</desc>
+  <programme start="20261230080000 +0100" stop="20261230085900 +0100" channel="wataniya1">
+    <title lang="ar">الفرجة التي نصنعها</title>
+    <desc lang="ar">الفرجة التي نصنعها...الفيلم كاملا(اشتغال بالأساس على كواليس المادة المصورة مع شخصياتنا في علاقة بالبحث العلمي في مواضيع لها علاقة بالتاريخ والحضارة والفن والتصوف)...
+اكتشافات غير منتظرة ومواهب وطباع خاصة بالشخصيات أدهشتنا وستدهش وتبهر من لا يعرفهم خارج اختصاصهم العلمي والبحثي... فاجأتنا هذه الشخصيات وتفاجأنا بمواهبهم وجلهم لم يسبق له أن غنى أمام كاميرا.
+على خلاف التقاليد المعروفة في الاحتراف أثناء تسجيل الأغاني لم نستعد تقنيا لجودة الصوت ولا الصورة أحينا لكن حرارة اللقاء بالشخصيات هي التي عوض عن الكل.
+</desc>
   </programme>
-  <programme start="20261229090000 +0100" stop="20261229110400 +0100" channel="wataniya1">
+  <programme start="20261230090000 +0100" stop="20261230105900 +0100" channel="wataniya1">
     <title lang="ar">صباحكم أحلى</title>
     <desc lang="ar">برنامج صباحي متنوّع يجمع بين الفائدة والمتعة، ويواكب اهتمامات العائلة في بداية اليوم.
 يتناول البرنامج أبرز المواضيع التي تهمّ الأسرة التونسية، من أخبار خفيفة ونصائح يومية، إلى فقرات صحية، اجتماعية وثقافية، مع استضافات تضيف قيمة وحيوية للحوار.
 هو موعد صباحي متكامل يمنح بداية يوم إيجابية ويقرّب المشاهد من نبض الحياة اليومية.</desc>
   </programme>
-  <programme start="20261229110500 +0100" stop="20261229113900 +0100" channel="wataniya1">
-    <title lang="ar">محلاها بلادي... تونس البية</title>
-    <desc lang="ar">برنامج يحتفي بجمال تونس يكتشف ملامحها كما نحبّها: أصيلة، متنوّعة، ومليئة بالحياة. هو دعوة لاكتشاف تفاصيل صغيرة تصنع الفرق، وتُبرز روح البلاد في أبسط صورها وأجملها.</desc>
+  <programme start="20261230110000 +0100" stop="20261230113900 +0100" channel="wataniya1">
+    <title lang="ar">30 دقيقة</title>
+    <desc lang="ar">" 30 دقيقة" 
+برنامج أسبوعي  من نوعية الحوارات، يعتمد عل استضافة ضيف  من جميع المجالات في كل حلقة، و الحديث معه عن أعماله او إنتاجاته أو أبحاثه الحالية، إلى جانب التطرق إلى مجال اختصاصه و موقعه في المجتمع و في العالم، و التعرف على مواقفه و قراءته لبعض الأحداث الآنية التي تعيشها الإنسانية.</desc>
   </programme>
-  <programme start="20261229114000 +0100" stop="20261229125900 +0100" channel="wataniya1">
+  <programme start="20261230114000 +0100" stop="20261230125900 +0100" channel="wataniya1">
     <title lang="ar">باب الرزق</title>
     <desc lang="ar">باب الرزق</desc>
   </programme>
-  <programme start="20261229130000 +0100" stop="20261229132900 +0100" channel="wataniya1">
+  <programme start="20261230130000 +0100" stop="20261230132900 +0100" channel="wataniya1">
     <title lang="ar">نشرة الظهر للأخبار </title>
     <desc lang="ar">نشرة الظهر للأخبار </desc>
   </programme>
-  <programme start="20261229133000 +0100" stop="20261229141900 +0100" channel="wataniya1">
+  <programme start="20261230133000 +0100" stop="20261230141900 +0100" channel="wataniya1">
     <title lang="ar"> مسلسل تحت سابع أرض</title>
     <desc lang="ar">يستغل الضابط (موسى) صلاحياته لتحقيق مكاسب شخصية بطرق فاسدة وملتوية، مما يجعله في مواجهة مباشرة مع الأشخاص الذين يبتزهم، بينما يكتشف أن أخويه يزوران الدولارات، فيجد نفسه في مأزق صعب بين تركهم لمواجهة العصابات بمفردهما، أو إدارة هذا العمل بنفسه لحمايتهما.</desc>
   </programme>
-  <programme start="20261229142000 +0100" stop="20261229152900 +0100" channel="wataniya1">
-    <title lang="ar">مسرح المدينة</title>
-    <desc lang="ar">حصة أسبوعية تعنى بالمسرح ومواكبة العروض المسرحية الراهنة وتناقشها مع عدد من المسرحيين</desc>
-  </programme>
-  <programme start="20261229153000 +0100" stop="20261229165900 +0100" channel="wataniya1">
-    <title lang="ar">عين على الحدث</title>
-    <desc lang="ar">موعد جديد مع المعلومة، ومواكبة  لأبرز المستجدات على الساحتين الوطنية والدولية، 
-عين على الحدث  يغوص اكثر في مشاغل المواطنين وانتظاراتهم، من خلال نقاط خارجية مباشرة تنقل نبض الشارع وتضع القضايا التي تهمّ المواطن في صدارة الاهتمام.</desc>
-  </programme>
-  <programme start="20261229170000 +0100" stop="20261229171900 +0100" channel="wataniya1">
-    <title lang="ar">النشرة المسائية للأخبار</title>
-    <desc lang="ar">النشرة المسائية للأخبار</desc>
-  </programme>
-  <programme start="20261229172000 +0100" stop="20261229172400 +0100" channel="wataniya1">
-    <title lang="ar">إصدارات</title>
-    <desc lang="ar">ملخص لآخر الاصدارات الادبية والدواوين الشعرية والنشريات الثقافية</desc>
-  </programme>
-  <programme start="20261229172500 +0100" stop="20261229181400 +0100" channel="wataniya1">
-    <title lang="ar">مسلسل وردة</title>
-    <desc lang="ar">مسلسل وردة</desc>
-  </programme>
-  <programme start="20261229181500 +0100" stop="20261229184900 +0100" channel="wataniya1">
-    <title lang="ar">زنقة الباشا</title>
-    <desc lang="ar">زواج جديد يثير غضب العائلة… وقصة حب طريفة في الحارة.
-بين التشويش العائلي ومحاولات كسب القلوب، تنطلق مواقف كوميدية لا تخلو من المفاجآت.</desc>
-  </programme>
-  <programme start="20261229185000 +0100" stop="20261229195900 +0100" channel="wataniya1">
-    <title lang="ar">حدث وتحليل</title>
-    <desc lang="ar">برنامج 'حدث وتحليل' يجمع نخبة من المحللين ليقدموا لكم قراءة هادئة وسط ضجيج الأخبار. من كواليس السياسة إلى أزمات الاقتصاد، نمنحكم الأدوات لتحليل الواقع واستشراف المستقبل</desc>
-  </programme>
-  <programme start="20261229200000 +0100" stop="20261229202900 +0100" channel="wataniya1">
-    <title lang="ar">النشرة الرئيسية للأخبار   </title>
-    <desc lang="ar">النشرة الرئيسية للأخبار </desc>
-  </programme>
-  <programme start="20261229203000 +0100" stop="20261229204400 +0100" channel="wataniya1">
-    <title lang="ar">النشرة الجوية</title>
-    <desc lang="ar">حالة الطقس المتوقعة  (حالة الطقس , الرياح و الرطوبة، أوقات الصلاة، الشروق و الغروب والتنبيهات...)</desc>
-  </programme>
-  <programme start="20261229204500 +0100" stop="20261229221400 +0100" channel="wataniya1">
+  <programme start="20261230142000 +0100" stop="20261230153900 +0100" channel="wataniya1">
     <title lang="ar">برنامج حلول</title>
     <desc lang="ar">برنامج اجتماعي يبحث عن الحلول بالتفاعل مع المواطنين عبر التواصل بتطبيقة الواتساب 41000713 وفقرات اخرى يتم فيها عرض انشطة مؤسسات الدولة مثل الداخلية والديوانة والتجارة
 </desc>
   </programme>
-  <programme start="20261229221500 +0100" stop="20261229225900 +0100" channel="wataniya1">
-    <title lang="ar"> مسلسل تحت سابع أرض</title>
-    <desc lang="ar">يستغل الضابط (موسى) صلاحياته لتحقيق مكاسب شخصية بطرق فاسدة وملتوية، مما يجعله في مواجهة مباشرة مع الأشخاص الذين يبتزهم، بينما يكتشف أن أخويه يزوران الدولارات، فيجد نفسه في مأزق صعب بين تركهم لمواجهة العصابات بمفردهما، أو إدارة هذا العمل بنفسه لحمايتهما.</desc>
-  </programme>
-  <programme start="20261229230000 +0100" stop="20261229235900 +0100" channel="wataniya1">
-    <title lang="ar">باب الرزق</title>
-    <desc lang="ar">باب الرزق</desc>
-  </programme>
-  <programme start="20261229000000 +0100" stop="20261229001400 +0100" channel="wataniya1">
-    <title lang="ar">نشرة منتصف الليل للأخبار </title>
-    <desc lang="ar">نشرة منتصف الليل للأخبار </desc>
-  </programme>
-  <programme start="20261229001500 +0100" stop="20261229001900 +0100" channel="wataniya1">
-    <title lang="ar">النشرة الجوية</title>
-    <desc lang="ar">حالة الطقس المتوقعة  (حالة الطقس , الرياح و الرطوبة، أوقات الصلاة، الشروق و الغروب والتنبيهات...)</desc>
-  </programme>
-  <programme start="20261229002000 +0100" stop="20261229010900 +0100" channel="wataniya1">
-    <title lang="ar">مسلسل وردة</title>
-    <desc lang="ar">مسلسل وردة</desc>
-  </programme>
-  <programme start="20261229011000 +0100" stop="20261229022900 +0100" channel="wataniya1">
+  <programme start="20261230154000 +0100" stop="20261230165900 +0100" channel="wataniya1">
     <title lang="ar">حدث وتحليل</title>
     <desc lang="ar">برنامج 'حدث وتحليل' يجمع نخبة من المحللين ليقدموا لكم قراءة هادئة وسط ضجيج الأخبار. من كواليس السياسة إلى أزمات الاقتصاد، نمنحكم الأدوات لتحليل الواقع واستشراف المستقبل</desc>
   </programme>
-  <programme start="20261229023000 +0100" stop="20261229025900 +0100" channel="wataniya1">
+  <programme start="20261230170000 +0100" stop="20261230171900 +0100" channel="wataniya1">
+    <title lang="ar">النشرة المسائية للأخبار</title>
+    <desc lang="ar">النشرة المسائية للأخبار</desc>
+  </programme>
+  <programme start="20261230172000 +0100" stop="20261230181400 +0100" channel="wataniya1">
+    <title lang="ar">مسلسل وردة</title>
+    <desc lang="ar">مسلسل وردة</desc>
+  </programme>
+  <programme start="20261230172000 +0100" stop="20261230172400 +0100" channel="wataniya1">
+    <title lang="ar">إصدارات</title>
+    <desc lang="ar">ملخص لآخر الاصدارات الادبية والدواوين الشعرية والنشريات الثقافية</desc>
+  </programme>
+  <programme start="20261230181500 +0100" stop="20261230184900 +0100" channel="wataniya1">
+    <title lang="ar">برنامج لغات </title>
+    <desc lang="ar">لغات: رحلة في عالم التواصل، من إشارات الكائنات وتفاعلها إلى لغات الإنسان والتكنولوجيا والذكاء الاصطناعي، بحثًا عن أنظمة التواصل التي تحكم عالمنا والطبيعة من حولنا.
+</desc>
+  </programme>
+  <programme start="20261230185000 +0100" stop="20261230195900 +0100" channel="wataniya1">
+    <title lang="ar">تونس الاقتصادية</title>
+    <desc lang="ar">تونس الاقتصادية</desc>
+  </programme>
+  <programme start="20261230200000 +0100" stop="20261230204400 +0100" channel="wataniya1">
+    <title lang="ar">النشرة الرئيسية للأخبار   </title>
+    <desc lang="ar">النشرة الرئيسية للأخبار </desc>
+  </programme>
+  <programme start="20261230204500 +0100" stop="20261230205900 +0100" channel="wataniya1">
+    <title lang="ar">النشرة الجوية</title>
+    <desc lang="ar">حالة الطقس المتوقعة  (حالة الطقس , الرياح و الرطوبة، أوقات الصلاة، الشروق و الغروب والتنبيهات...)</desc>
+  </programme>
+  <programme start="20261230210000 +0100" stop="20261230225900 +0100" channel="wataniya1">
+    <title lang="ar">حفل ريهام عبد الحكيم ومحرزية الطويل </title>
+    <desc lang="ar">حفل ريهام عبد الحكيم ومحرزية الطويل  "70 سنة من العلاقات الدبلوماسية التونسية المصرية"</desc>
+  </programme>
+  <programme start="20261230230000 +0100" stop="20261230235900 +0100" channel="wataniya1">
+    <title lang="ar">باب الرزق</title>
+    <desc lang="ar">باب الرزق</desc>
+  </programme>
+  <programme start="20261230000000 +0100" stop="20261230001400 +0100" channel="wataniya1">
+    <title lang="ar">نشرة منتصف الليل للأخبار </title>
+    <desc lang="ar">نشرة منتصف الليل للأخبار </desc>
+  </programme>
+  <programme start="20261230001500 +0100" stop="20261230001900 +0100" channel="wataniya1">
+    <title lang="ar">النشرة الجوية</title>
+    <desc lang="ar">حالة الطقس المتوقعة  (حالة الطقس , الرياح و الرطوبة، أوقات الصلاة، الشروق و الغروب والتنبيهات...)</desc>
+  </programme>
+  <programme start="20261230002000 +0100" stop="20261230010900 +0100" channel="wataniya1">
+    <title lang="ar">مسلسل وردة</title>
+    <desc lang="ar">مسلسل وردة</desc>
+  </programme>
+  <programme start="20261230011000 +0100" stop="20261230022900 +0100" channel="wataniya1">
+    <title lang="ar">تونس الاقتصادية</title>
+    <desc lang="ar">تونس الاقتصادية</desc>
+  </programme>
+  <programme start="20261230023000 +0100" stop="20261230025900 +0100" channel="wataniya1">
     <title lang="ar">زنقة الباشا</title>
     <desc lang="ar">زواج جديد يثير غضب العائلة… وقصة حب طريفة في الحارة.
 بين التشويش العائلي ومحاولات كسب القلوب، تنطلق مواقف كوميدية لا تخلو من المفاجآت.</desc>
   </programme>
-  <programme start="20261229030000 +0100" stop="20261229045900 +0100" channel="wataniya1">
+  <programme start="20261230030000 +0100" stop="20261230045900 +0100" channel="wataniya1">
     <title lang="ar">صباحكم أحلى</title>
     <desc lang="ar">برنامج صباحي متنوّع يجمع بين الفائدة والمتعة، ويواكب اهتمامات العائلة في بداية اليوم.
 يتناول البرنامج أبرز المواضيع التي تهمّ الأسرة التونسية، من أخبار خفيفة ونصائح يومية، إلى فقرات صحية، اجتماعية وثقافية، مع استضافات تضيف قيمة وحيوية للحوار.
 هو موعد صباحي متكامل يمنح بداية يوم إيجابية ويقرّب المشاهد من نبض الحياة اليومية.</desc>
   </programme>
-  <programme start="20261229050000 +0100" stop="20261229055900 +0100" channel="wataniya1">
+  <programme start="20261230050000 +0100" stop="20261230055900 +0100" channel="wataniya1">
     <title lang="ar">قصص من الأرض</title>
     <desc lang="ar">رحلة استكشافية حول أعظم وأطول الأنهار في العالم، والتي كانت مهداً للحضارات وشريان الحياة لملايين الكائنات</desc>
   </programme>
